@@ -18,7 +18,7 @@ reponame="passwordpusher"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/pglombardo/pwpush
-password_pusher_version=2.9
+password_pusher_version=2.20.1
 # Create a new empty container image
 container=$(buildah from scratch)
 
