@@ -25,7 +25,7 @@ container=$(buildah from scratch)
 # Reuse existing nodebuilder-passwordpusher container, to speed up builds
 if ! buildah containers --format "{{.ContainerName}}" | grep -q nodebuilder-passwordpusher; then
   echo "Pulling NodeJS runtime..."
-  buildah from --name nodebuilder-passwordpusher -v "${PWD}:/usr/src:Z" docker.io/library/node:26.13.0-slim
+  buildah from --name nodebuilder-passwordpusher -v "${PWD}:/usr/src:Z" docker.io/library/node:26.15.0-slim
   buildah run nodebuilder-passwordpusher sh -c "npm install -g corepack@${corepack_version} && corepack enable"
 fi
 
